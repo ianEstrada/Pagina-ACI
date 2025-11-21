@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+{% load static %}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios - ACIBERSEGURIDAD</title>
+  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="{% url 'index' %}">
+          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
+        </a>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="{% url 'index' %}">Inicio</a></li>
+        <li class="dropdown">
+          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
+            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
+            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
+            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
+          </ul>
+        </li>
+        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
+        <li><a href="#">Contacto</a></li>
+        <li><a href="#">Quiénes Somos</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- IMAGEN DE SERVICIOS -->
+  <section class="banner-servicios">
+    <img src="{% static 'img/4servicios.png' %}" alt="Nuestros Servicios">
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <section class="intro-servicios">
+    <h1>NUESTROS SERVICIOS</h1>
+    <p>
+      Nos dedicamos a ofrecer servicios en 4 vertientes tecnológicos, las cuales lo 
+      conforman la ciberseguridad, infraestructura, datacenter y desarrollo. Contamos
+      con un equipo capacitado para cada área del trabajo garantizando que se cumplan
+      con las normas y estándares de calidad y una pasión compartida por la innovación.
+      Estamos aquí para ayudarte a enfrentar los desafíos tecnológicos del mundo actual.
+    </p>
+    <p>
+      En un entorno cada vez más digital y conectado, la seguridad cibernética se ha 
+      convertido en una prioridad fundamental. Nuestros expertos en ciberseguridad 
+      trabajan incansablemente para proteger tus activos digitales y garantizar la 
+      continuidad de tus operaciones en un mundo en constante evolución.
+    </p>
+    <p>
+      En nuestros servicios de ciberseguridad, ofrecemos soluciones completas en
+      infraestructura, desde el diseño y la implementación de redes seguras hasta 
+      la gestión eficiente de servidores y sistemas. Nuestro compromiso con la excelencia 
+      se extiende también a nuestros servicios de datacenter, donde garantizamos el 
+      rendimiento óptimo y la disponibilidad de tus datos críticos.
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="{% url 'terminos' %}">Términos y condiciones</a>
+      <a href="{% url 'cookies' %}">Administración de cookies</a>
+      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
+    </div>
+    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Script del Navbar Responsive -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.querySelector('.navbar-menu');
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const dropdownMenu = document.querySelector('.dropdown-menu');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        menuToggle.classList.toggle('open');
+      });
+    }
+
+    if (dropdownToggle && dropdownMenu) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768 || navMenu.classList.contains('active')) {
+          e.preventDefault();
+          dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

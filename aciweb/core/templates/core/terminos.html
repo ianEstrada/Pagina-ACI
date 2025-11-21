@@ -1,0 +1,142 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Términos y Condiciones - ACIBERSEGURIDAD</title>
+  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="{% url 'index' %}">
+          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
+        </a>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="{% url 'index' %}">Inicio</a></li>
+        <li class="dropdown">
+          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
+            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
+            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
+            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
+          </ul>
+        </li>
+        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
+        <li><a href="{% url 'contact' %}">Contacto</a></li>
+        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="legal-container">
+    <section class="legal-header">
+      <h1>Términos y Condiciones</h1>
+      <p class="ultima-actualizacion">📅 Última actualización: 9 de abril de 2024</p>
+    </section>
+
+    <section class="legal-content">
+      <div class="legal-card">
+        <h2>1. Introducción</h2>
+        <p>Estos Términos y condiciones se aplican a este sitio web y a las transacciones relacionadas con nuestros productos y servicios. Usted puede estar obligado por contratos adicionales relacionados con su relación con nosotros o con cualquier producto o servicio que reciba de nosotros.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>2. Vinculación</h2>
+        <p>Al registrarse en este sitio web, acceder a él o utilizarlo de cualquier otro modo, usted acepta someterse a las condiciones que se exponen a continuación.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>3. Comunicación electrónica</h2>
+        <p>Al utilizar este sitio web o comunicarse con nosotros por medios electrónicos, usted acepta y reconoce que podemos comunicarnos con usted electrónicamente.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>4. Propiedad intelectual</h2>
+        <p>Nosotros o nuestros licenciantes poseemos y controlamos todos los derechos de autor y otros derechos de propiedad intelectual en el sitio web y en los datos, información y otros recursos mostrados en el mismo.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>5. Propiedad de terceros</h2>
+        <p>Nuestro sitio web puede incluir hipervínculos u otras referencias a sitios web de terceros. No garantizamos ni asumimos ninguna responsabilidad por los contenidos de esos sitios web.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>6. Uso responsable</h2>
+        <p>Al visitar nuestro sitio web, usted se compromete a utilizarlo sólo para los fines previstos y según lo permitido por estos términos, cualquier contrato adicional con nosotros y las leyes aplicables.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>7. Envío de ideas</h2>
+        <p>No envíe ideas, invenciones u otra información que pueda considerarse propiedad intelectual sin un acuerdo previo por escrito. Si las envía, nos concede una licencia irrevocable para usarlas sin compensación.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>8. Terminación de uso</h2>
+        <p>Podemos modificar o interrumpir temporal o permanentemente el acceso al sitio web o a cualquiera de sus servicios sin previo aviso o responsabilidad.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>9. Garantías y responsabilidad</h2>
+        <p>Este sitio web se proporciona “tal cual” y “según disponibilidad”. No garantizamos que cumpla con sus expectativas ni que funcione sin errores o interrupciones.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>10. Privacidad</h2>
+        <p>Para acceder a nuestro sitio web y/o servicios, es posible que se le pida que proporcione cierta información personal. Nos comprometemos a proteger su privacidad y a manejar sus datos conforme a nuestra política correspondiente.</p>
+      </div>
+
+      <div class="legal-card">
+        <h2>11. Contacto</h2>
+        <p>Este sitio web es propiedad y está gestionado por <strong>APPS CIBERSEGURIDAD INFORMÁTICA S.A.S. de C.V.</strong>.  
+        Puede ponerse en contacto con nosotros a través de la página de <a href="{% url 'contact' %}">Contacto</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="{% url 'terminos' %}" class="active">Términos y condiciones</a>
+      <a href="{% url 'cookies' %}">Administración de cookies</a>
+      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
+    </div>
+    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT NAVBAR RESPONSIVE -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.querySelector('.navbar-menu');
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const dropdownMenu = document.querySelector('.dropdown-menu');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        menuToggle.classList.toggle('open');
+      });
+    }
+
+    if (dropdownToggle && dropdownMenu) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768 || navMenu.classList.contains('active')) {
+          e.preventDefault();
+          dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

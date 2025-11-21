@@ -1,0 +1,155 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ciberseguridad - ACI</title>
+  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="{% url 'index' %}">
+          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
+        </a>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="{% url 'index' %}">Inicio</a></li>
+        <li class="dropdown">
+          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
+            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
+            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
+            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
+          </ul>
+        </li>
+        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
+        <li><a href="{% url 'contact' %}">Contacto</a></li>
+        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <figure class="service-banner-visual">
+    <img src="{% static 'img/ciberseguridadV.png' %}" alt="Ilustración de servicios de Ciberseguridad, defensa digital y protección de datos">
+  </figure>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="service-layout-single"> 
+    <article class="service-content">
+      <h1 class="service-title">Ciberseguridad</h1>
+      <p class="intro-text">
+        Protegemos lo que más valoras. Nuestras soluciones de ciberseguridad avanzada garantizan 
+        la integridad, confidencialidad y disponibilidad de tus datos y sistemas, 24/7.
+      </p>
+      
+      <section id="seguridad" class="service-section">
+        <img src="{% static 'img/cibers/seguridadproteccion.png' %}" alt="Icono de escudo de seguridad" class="section-icon">
+        <div class="section-card">
+          <h2>Seguridad y Protección</h2>
+          <p>Desplegamos mecanismos de protección perimetral y endpoint con herramientas de última generación que bloquean amenazas antes de que interfieran con tus sistemas. Nuestras soluciones incluyen firewalls avanzados y seguridad antivirus y antimalware integral.</p>
+        </div>
+      </section>
+
+      <section id="atp" class="service-section">
+        <img src="{% static 'img/cibers/atp.png' %}" alt="Icono de protección avanzada contra amenazas" class="section-icon">
+        <div class="section-card">
+          <h2>Advanced Threat Protection (ATP)</h2>
+          <p>Vamos más allá de la seguridad tradicional, utilizamos inteligencia artificial y aprendizaje automático para detectar y responder a amenazas complejas como ataques zero-day y ransomware dirigidos.</p>
+        </div>
+      </section>
+
+      <section id="deteccion" class="service-section">
+        <img src="{% static 'img/cibers/Detección de Amenazas.png' %}" alt="Icono de detección de amenazas" class="section-icon">
+        <div class="section-card">
+          <h2>Detección de Amenazas</h2>
+          <p>Un sistema robusto de monitoreo continuo para identificar comportamientos anómalos o maliciosos en tiempo real. Esto permite una respuesta rápida y reduce el tiempo de permanencia de los atacantes en tu red.</p>
+        </div>
+      </section>
+
+      <section id="auditorias" class="service-section">
+        <img src="{% static 'img/cibers/Auditoría de Redes.png' %}" alt="Icono de auditoría de redes" class="section-icon">
+        <div class="section-card">
+          <h2>Auditoría de Redes</h2>
+          <p>Evaluaciones exhaustivas de tu infraestructura para identificar debilidades de configuración, compliance y diseño. Entregamos un informe detallado con pasos accionables para fortalecer tu postura de seguridad.</p>
+        </div>
+      </section>
+
+      <section id="ids" class="service-section">
+        <img src="{% static 'img/cibers/Sistemas Detectores de Intrusos.png' %}" alt="Icono de sistema detector de intrusos" class="section-icon">
+        <div class="section-card">
+          <h2>Sistemas Detectores de Intrusos (IDS)</h2>
+          <p>Implementación y gestión de herramientas IDS que supervisan el tráfico de la red, alertando sobre patrones sospechosos que indican un intento de acceso no autorizado o una brecha de seguridad en curso.</p>
+        </div>
+      </section>
+
+      <section id="vulnerabilidades" class="service-section">
+        <img src="{% static 'img/cibers/Análisis de Vulnerabilidades.png' %}" alt="Icono de análisis de vulnerabilidades" class="section-icon">
+        <div class="section-card">
+          <h2>Análisis de Vulnerabilidades</h2>
+          <p>Escaneo y análisis periódico de tus sistemas y aplicaciones para descubrir fallas de seguridad (exploits) antes de que los ciberdelincuentes puedan aprovecharlas. Parte esencial de un ciclo de vida de seguridad proactivo.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="{% url 'terminos' %}">Términos y condiciones</a>
+      <a href="{% url 'cookies' %}">Administración de cookies</a>
+      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
+    </div>
+    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    // --- Carrusel (opcional) ---
+    const slides = document.querySelectorAll(".carousel img");
+    let current = 0;
+    if (slides.length > 0) {
+      setInterval(() => {
+        slides[current].classList.remove("active");
+        current = (current + 1) % slides.length;
+        slides[current].classList.add("active");
+      }, 3000);
+    }
+
+    // --- Navbar Responsive ---
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.querySelector('.navbar-menu');
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const dropdownMenu = document.querySelector('.dropdown-menu');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        menuToggle.classList.toggle('open');
+        if (!navMenu.classList.contains('active') && dropdownMenu)
+          dropdownMenu.style.display = 'none';
+      });
+    }
+
+    if (dropdownToggle && dropdownMenu) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) {
+          e.preventDefault();
+          dropdownMenu.style.display =
+            dropdownMenu.style.display === 'block' ? 'none' : 'block';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

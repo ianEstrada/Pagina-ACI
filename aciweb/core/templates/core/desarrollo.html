@@ -1,0 +1,158 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desarrollo de Software - ACI</title>
+  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="{% url 'index' %}">
+          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
+        </a>
+      </div>
+      <ul class="navbar-menu">
+        <li><a href="{% url 'index' %}">Inicio</a></li>
+        <li class="dropdown">
+          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
+            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
+            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
+            <li><a href="{% url 'desarrollo' %}" class="active">Desarrollo de Software</a></li>
+          </ul>
+        </li>
+        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
+        <li><a href="{% url 'contact' %}">Contacto</a></li>
+        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
+      </ul>
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <figure class="service-banner-visual">
+    <img src="{% static 'img/desarrolloV.png' %}" alt="Ilustración de desarrollo de software y código en pantalla">
+  </figure>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="service-layout-single"> 
+    <article class="service-content">
+      <h1 class="service-title">Desarrollo de Software</h1>
+      <p class="intro-text">
+        Transformamos tus ideas en soluciones digitales funcionales y a medida. Nuestro equipo de desarrollo crea aplicaciones web, móviles y empresariales que optimizan procesos, impulsan el crecimiento y te dan una ventaja competitiva en el mercado.
+      </p>
+      
+      <section id="marketing" class="service-section">
+        <img src="{% static 'img/dev/mark.png' %}" alt="Icono de Marketing Digital" class="section-icon">
+        <div class="section-card">
+          <h2>Marketing Digital</h2>
+          <p>Potenciamos tu presencia en línea con estrategias de SEO, SEM y gestión de redes sociales, conectando tu marca con la audiencia correcta para generar resultados medibles.</p>
+        </div>
+      </section>
+
+      <section id="moviles" class="service-section">
+        <img src="{% static 'img/dev/movil.png' %}" alt="Icono de Aplicaciones Móviles" class="section-icon">
+        <div class="section-card">
+          <h2>Aplicaciones Móviles</h2>
+          <p>Desarrollamos aplicaciones nativas e híbridas para iOS y Android, ofreciendo experiencias de usuario intuitivas y un rendimiento excepcional en la palma de su mano.</p>
+        </div>
+      </section>
+
+      <section id="empresarial" class="service-section">
+        <img src="{% static 'img/dev/empre.png' %}" alt="Icono de Desarrollo Empresarial" class="section-icon">
+        <div class="section-card">
+          <h2>Desarrollo Empresarial</h2>
+          <p>Creamos software a medida que se integra perfectamente con tus operaciones, automatizando flujos de trabajo y mejorando la eficiencia en todas las áreas de tu negocio.</p>
+        </div>
+      </section>
+
+      <section id="web" class="service-section">
+        <img src="{% static 'img/dev/web.png' %}" alt="Icono de Desarrollo Web" class="section-icon">
+        <div class="section-card">
+          <h2>Desarrollo Web</h2>
+          <p>Construimos sitios web y plataformas web robustas, seguras y escalables, utilizando las últimas tecnologías para garantizar una experiencia de usuario rápida y atractiva.</p>
+        </div>
+      </section>
+
+      <section id="rpa" class="service-section">
+        <img src="{% static 'img/dev/rpa.png' %}" alt="Icono de Soluciones RPA" class="section-icon">
+        <div class="section-card">
+          <h2>Soluciones RPA</h2>
+          <p>Implementamos Robots de Software (RPA) para automatizar tareas manuales y repetitivas, liberando a tu equipo para que se enfoque en actividades de mayor valor estratégico.</p>
+        </div>
+      </section>
+
+      <section id="erp" class="service-section">
+        <img src="{% static 'img/dev/erp.png' %}" alt="Icono de Sistemas ERP" class="section-icon">
+        <div class="section-card">
+          <h2>Sistemas ERP</h2>
+          <p>Desarrollamos e integramos sistemas de planificación de recursos empresariales (ERP) para centralizar la gestión de finanzas, inventario, ventas y operaciones.</p>
+        </div>
+      </section>
+
+      <section id="inventarios" class="service-section">
+        <img src="{% static 'img/dev/ventasinv.png' %}" alt="Icono de Sistemas de Inventarios y Ventas" class="section-icon">
+        <div class="section-card">
+          <h2>Sistemas de Inventarios y Ventas</h2>
+          <p>Creamos sistemas personalizados para el control de stock, gestión de puntos de venta (POS) y seguimiento de ventas, dándote visibilidad completa de tu operación comercial.</p>
+        </div>
+      </section>
+
+      <section id="ml" class="service-section">
+        <img src="{% static 'img/dev/ia.png' %}" alt="Icono de Machine Learning e IA" class="section-icon">
+        <div class="section-card">
+          <h2>Machine Learning e IA</h2>
+          <p>Integramos modelos de inteligencia artificial y aprendizaje automático para analizar datos, predecir tendencias y automatizar decisiones complejas en tus aplicaciones.</p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="{% url 'terminos' %}">Términos y condiciones</a>
+      <a href="{% url 'cookies' %}">Administración de cookies</a>
+      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
+    </div>
+    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- SCRIPT NAVBAR RESPONSIVE -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navMenu = document.querySelector('.navbar-menu');
+    const dropdownToggle = document.querySelector('.dropdown-toggle');
+    const dropdownMenu = document.querySelector('.dropdown-menu');
+  
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        menuToggle.classList.toggle('open');
+        if (!navMenu.classList.contains('active') && dropdownMenu)
+          dropdownMenu.style.display = 'none';
+      });
+    }
+  
+    if (dropdownToggle && dropdownMenu) {
+      dropdownToggle.addEventListener('click', (e) => {
+        if (window.innerWidth <= 768) { 
+          e.preventDefault(); 
+          dropdownMenu.style.display =
+            dropdownMenu.style.display === 'block' ? 'none' : 'block';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

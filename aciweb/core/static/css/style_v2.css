@@ -1,0 +1,366 @@
+/* ===========================================================
+   NUEVA VERSIÓN DE ESTILO — CORPORATIVA / SOBRIA
+   -----------------------------------------------------------
+   Paleta: blanco, gris claro, negro, dorado (#937c00)
+   Tipografía: "Poppins", sans-serif
+   =========================================================== */
+
+@import url("style.css");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --------- BASE GENERAL --------- */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f7f7;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* --------- NAVBAR --------- */
+.navbar {
+  background: linear-gradient(90deg, #fff 0%, #f1f1f1 100%);
+  height: 80px;
+  border-bottom: 2px solid #937c00;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-menu li a {
+  color: #111;
+  font-weight: 600;
+}
+
+.navbar-menu li a:hover {
+  color: #937c00;
+}
+
+.dropdown-menu {
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-menu li a {
+  color: #000;
+}
+.dropdown-menu li a:hover {
+  background: #937c00;
+  color: #fff;
+}
+
+/* --------- HERO / VIDEO --------- */
+.video-banner video {
+  object-fit: cover;
+  filter: brightness(0.8);
+}
+
+.video-overlay h1,
+.video-overlay p {
+  color: #fff;
+}
+
+/* --------- SECCIÓN SOLUCIONES --------- */
+.soluciones {
+  background-color: #fff;
+  border-top: 4px solid #937c00;
+  border-bottom: 4px solid #937c00;
+  padding: 100px 30px;
+}
+
+.soluciones h2 {
+  color: #111;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.solucion-item {
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  color: #333;
+}
+
+.solucion-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.solucion-item h3 {
+  color: #937c00;
+}
+
+.solucion-item ul li a {
+  background: #937c00;
+  color: #fff;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.solucion-item ul li a:hover {
+  background: #707070;
+  color: #fff;
+}
+
+/* --------- IMAGEN POR QUÉ ELEGIRNOS --------- */
+.porque-elegirnos img {
+  border-radius: 0;
+  box-shadow: none;
+  margin-top: 100px;
+  filter: brightness(0.95);
+}
+
+/* --------- CERTIFICACIONES --------- */
+.certificaciones {
+  background-color: #f9f9f9;
+  border-top: 3px solid #937c00;
+  padding: 100px 30px;
+}
+
+.certificaciones h2 {
+  color: #000;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.certificaciones p {
+  color: #444;
+  font-size: 1.15rem;
+}
+
+/* --------- FOOTER --------- */
+.footer {
+  background: white;
+  color: #eee;
+  border-top: 3px solid #937c00;
+  padding: 20px 0;
+  font-size: 0.95rem;
+}
+
+.footer a {
+  color: #937c00;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* --------- BOTONES GENERALES --------- */
+.btn, .btn-enviar, .btn-volver, .btn-descargar {
+  background: #937c00;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover, .btn-enviar:hover, .btn-volver:hover, .btn-descargar:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* --------- FORMULARIO CONTACTO --------- */
+.contacto-form {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  height: 100px; /* Se mantiene tu altura de logo */
+}
+
+/* --------- MARCAS --------- */
+.marca-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.marca-item p {
+  color: #444;
+}
+
+.marca-item img {
+  filter: grayscale(20%) contrast(110%);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.marca-item:hover img {
+  transform: scale(1.05);
+  filter: brightness(1.05);
+}
+
+/* --------- MEDIA QUERIES --------- */
+@media (max-width: 768px) {
+  .soluciones {
+    padding: 60px 20px;
+  }
+  .certificaciones {
+    padding: 60px 20px;
+  }
+  .navbar {
+    background: #fff;
+  }
+}
+
+/* ===========================================================
+   CIBERSEGURIDAD - NUEVO DISEÑO
+   =========================================================== */
+
+/* --------- NAVBAR CORPORATIVA --------- */
+.navbar {
+  background: linear-gradient(90deg, #fff 0%, #f8f8f8 100%);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  height: 80px;
+  padding: 0 50px;
+  border-bottom: 3px solid #937c00;
+}
+
+.navbar-left img.logo {
+  height: 100px;
+  margin-top: 10px;
+}
+
+.navbar-menu li a {
+  color: #000;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-menu li a:hover {
+  color: #937c00;
+}
+
+.dropdown-menu {
+  background: #fff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.dropdown-menu li a {
+  color: #000;
+}
+
+.dropdown-menu li a:hover {
+  background-color: #937c00;
+  color: #fff;
+}
+
+/* --------- BANNER PRINCIPAL --------- */
+.service-banner-visual img {
+  width: 100%;
+  height: 75vh;
+  object-fit: cover;
+  border-radius: 0;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.25);
+}
+
+.service-content{
+    text-align: center;
+}
+
+/* --------- SECCIONES DE SERVICIO (2 columnas) --------- */
+.service-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 60px auto;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-section:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+}
+
+/* Imagen en la izquierda */
+.section-icon {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+  object-fit: contain;
+}
+
+/* Tarjeta de texto */
+.section-card {
+  background-color: #fefefe;
+  border-left: 4px solid #937c00;
+  padding: 25px 30px;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+.section-card h2 {
+  font-size: 1.8rem;
+  color: #937c00;
+  margin-bottom: 10px;
+}
+
+.section-card p {
+  color: #333;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+/* --------- TÍTULO PRINCIPAL --------- */
+.service-title {
+  text-align: center;
+  font-size: 3rem;
+  margin: 50px 0 20px;
+  color: #111;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-bottom: 4px solid #937c00;
+  display: inline-block;
+}
+
+.intro-text {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  text-align: justify;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* --------- FOOTER --------- */
+.footer {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 15px 0;
+  border-top: 3px solid #937c00;
+  font-size: 0.95rem;
+}
+
+/* --------- RESPONSIVE --------- */
+@media (max-width: 992px) {
+  .service-section {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .section-icon {
+    width: 70%;
+    margin: 0 auto 20px;
+  }
+
+  .section-card {
+    text-align: center;
+  }
+}
+
