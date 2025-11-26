@@ -1,142 +1,58 @@
+{% extends 'core/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Datacenter - ACIBERSEGURIDAD</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
-  <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}" class="active">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
-      </ul>
-      <div class="menu-toggle" id="menu-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </nav>
-  </header>
 
-  <!-- BANNER -->
+{% block title %}ACI - Soluciones de Datacenter{% endblock %}
+
+{% block content %}
+
   <figure class="service-banner-visual">
-    <img src="{% static 'img/datacenterV.png' %}" alt="Ilustración de un centro de datos moderno y seguro">
+    <img src="{% static 'img/DATAC.png' %}" alt="Ilustración de un centro de datos moderno y seguro">
   </figure>
 
-  <!-- CONTENIDO PRINCIPAL -->
-  <main class="service-layout-single"> 
-    <article class="service-content">
-      <h1 class="service-title">Datacenter</h1>
-      <p class="intro-text">
-        Centralizamos y protegemos el corazón de tu operación digital. Nuestras soluciones de Datacenter ofrecen un entorno seguro, escalable y de alta disponibilidad para alojar tus servidores y servicios críticos, ya sea en la nube o en tus instalaciones.
-      </p>
-      
-      <section id="servidores" class="service-section">
+  <div class="service-layout"> 
+    <p class="intro-text">
+      Centralizamos, protegemos el corazón de tu operación digital. Nuestras soluciones de Datacenter ofrecen un entorno seguro, escalable, de alta disponibilidad para alojar tus servidores, servicios críticos, ya sea en la nube, en tus instalaciones.
+    </p>
+
+    <div class="service-grid">
+
+      <section id="servidores" class="service-card">
         <img src="{% static 'img/data/servidores.png' %}" alt="Icono de servidores en rack" class="section-icon">
-        <div class="section-card">
-          <h2>Servidores</h2>
-          <p>Ofrecemos soluciones de servidores de alto rendimiento, optimizados para tus cargas de trabajo específicas, garantizando velocidad y fiabilidad para tus aplicaciones.</p>
-        </div>
+        <h3>Servidores</h3>
+        <p>Ofrecemos soluciones de servidores de alto rendimiento, optimizados para tus cargas de trabajo específicas, garantizando velocidad, fiabilidad para tus aplicaciones.</p>
       </section>
 
-      <section id="aws" class="service-section">
+      <section id="aws" class="service-card">
         <img src="{% static 'img/data/aws.png' %}" alt="Icono de Amazon Web Services (AWS)" class="section-icon">
-        <div class="section-card">
-          <h2>AWS (Amazon Web Services)</h2>
-          <p>Como partners de AWS, te ayudamos a migrar, gestionar y optimizar tus servicios en la nube líder del mercado, aprovechando su potencia para la innovación y el crecimiento.</p>
-        </div>
+        <h3>AWS</h3>
+        <p>Como partners de AWS, te ayudamos a migrar, gestionar, optimizar tus servicios en la nube líder del mercado, aprovechando su potencia para la innovación, el crecimiento.</p>
       </section>
 
-      <section id="acronis" class="service-section">
+      <section id="acronis" class="service-card">
         <img src="{% static 'img/data/acronis.png' %}" alt="Icono de Acronis" class="section-icon">
-        <div class="section-card">
-          <h2>Acronis</h2>
-          <p>Implementamos soluciones de Acronis para una ciberprotección integral, combinando backups, recuperación ante desastres y seguridad antimalware en una sola plataforma.</p>
-        </div>
+        <h3>Acronis</h3>
+        <p>Implementamos soluciones de Acronis para una ciberprotección integral, combinando backups, recuperación ante desastres, seguridad antimalware en una sola plataforma.</p>
       </section>
 
-      <section id="seguridad" class="service-section">
+      <section id="seguridad" class="service-card">
         <img src="{% static 'img/data/seguridad.png' %}" alt="Icono de seguridad avanzada" class="section-icon">
-        <div class="section-card">
-          <h2>Seguridad Avanzada</h2>
-          <p>Protegemos tu Datacenter con múltiples capas de seguridad física y lógica, incluyendo firewalls, control de acceso y monitoreo constante para prevenir cualquier amenaza.</p>
-        </div>
+        <h3>Seguridad Avanzada</h3>
+        <p>Protegemos tu Datacenter con múltiples capas de seguridad física, lógica, incluyendo firewalls, control de acceso, monitoreo constante para prevenir cualquier amenaza.</p>
       </section>
 
-      <section id="disponibilidad" class="service-section">
+      <section id="disponibilidad" class="service-card">
         <img src="{% static 'img/data/atencion.png' %}" alt="Icono de reloj 24/7" class="section-icon">
-        <div class="section-card">
-          <h2>Disponibilidad 24/7</h2>
-          <p>Diseñamos arquitecturas redundantes y sistemas de respaldo para garantizar que tus servicios estén siempre en línea, minimizando el tiempo de inactividad y asegurando la continuidad del negocio.</p>
-        </div>
+        <h3>Disponibilidad 24/7</h3>
+        <p>Diseñamos arquitecturas redundantes, sistemas de respaldo para garantizar que tus servicios estén siempre en línea, minimizando el tiempo de inactividad, asegurando la continuidad del negocio.</p>
       </section>
 
-      <section id="escalabilidad" class="service-section">
+      <section id="escalabilidad" class="service-card">
         <img src="{% static 'img/data/escalable.png' %}" alt="Icono de crecimiento y escalabilidad" class="section-icon">
-        <div class="section-card">
-          <h2>Soluciones Escalables</h2>
-          <p>Nuestras soluciones de Datacenter crecen contigo. Adaptamos los recursos de cómputo, almacenamiento y red según las demandas de tu empresa, de forma ágil y eficiente.</p>
-        </div>
+        <h3>Soluciones Escalables</h3>
+        <p>Nuestras soluciones de Datacenter crecen contigo. Adaptamos los recursos de cómputo, almacenamiento, red según las demandas de tu empresa, de forma ágil, eficiente.</p>
       </section>
-    </article>
-  </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
     </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
+  </div>
 
-  <!-- SCRIPT NAVBAR RESPONSIVE -->
-  <script>
-    const menuToggle = document.getElementById('menu-toggle');
-    const navMenu = document.querySelector('.navbar-menu');
-    const dropdownToggle = document.querySelector('.dropdown-toggle');
-    const dropdownMenu = document.querySelector('.dropdown-menu');
-  
-    if (menuToggle) {
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('open');
-        if (!navMenu.classList.contains('active') && dropdownMenu)
-          dropdownMenu.style.display = 'none';
-      });
-    }
-  
-    if (dropdownToggle && dropdownMenu) {
-      dropdownToggle.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768) {
-          e.preventDefault(); 
-          dropdownMenu.style.display =
-            dropdownMenu.style.display === 'block' ? 'none' : 'block';
-        }
-      });
-    }
-  </script>
-</body>
-</html>
+{% endblock %}

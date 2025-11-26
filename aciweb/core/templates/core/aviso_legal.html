@@ -1,50 +1,15 @@
+{% extends 'core/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aviso Legal - ACIBERSEGURIDAD</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
-  <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
-      </ul>
-      <div class="menu-toggle" id="menu-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </nav>
-  </header>
 
-  <!-- CONTENIDO PRINCIPAL -->
-  <main class="legal-container">
+{% block title %}Aviso Legal - ACIBERSEGURIDAD{% endblock %}
+
+{% block content %}
+
+  <div class="legal-container">
     <section class="legal-header">
       <h1>Aviso Legal y Reglamentario</h1>
       <p class="ultima-actualizacion">
-        📅 Última actualización: abril 9, 2024
+        Última actualización: Octubre 20, 2025
       </p>
     </section>
 
@@ -91,40 +56,6 @@
       </div>
 
     </section>
-  </main>
+  </div>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}" class="active">Aviso legal</a>
-    </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
-
-  <!-- SCRIPTS -->
-  <script>
-    const menuToggle = document.getElementById('menu-toggle');
-    const navMenu = document.querySelector('.navbar-menu');
-    const dropdownToggle = document.querySelector('.dropdown-toggle');
-    const dropdownMenu = document.querySelector('.dropdown-menu');
-
-    if (menuToggle) {
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('open');
-      });
-    }
-
-    if (dropdownToggle && dropdownMenu) {
-      dropdownToggle.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768 || navMenu.classList.contains('active')) {
-          e.preventDefault();
-          dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-        }
-      });
-    }
-  </script>
-</body>
-</html>
+{% endblock %}

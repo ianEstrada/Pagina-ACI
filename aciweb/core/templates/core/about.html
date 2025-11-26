@@ -1,73 +1,46 @@
+{% extends 'core/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quiénes Somos - ACIBERSEGURIDAD</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
-  <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-        <li><a href="{% url 'about' %}" class="active">Quiénes Somos</a></li>
-      </ul>
-      <div class="menu-toggle" id="menu-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </nav>
-  </header>
 
-  <!-- SECCIÓN PRINCIPAL -->
-  <main class="about-container">
+{% block title %}Quiénes Somos - ACIBERSEGURIDAD{% endblock %}
+
+{% block content %}
+
     <section class="about-content">
       <h1>Quiénes Somos</h1>
       <p>
-        Somos una empresa dedicada, especializada y comprometida en generar bienestar y confianza a nuestros clientes, haciéndolos sentir seguros de que su información estará salvaguardada y disponible para ellos en todo momento. 
-        Con más de 20 años de experiencia, ACI es una organización centrada en ciberseguridad, infraestructura, desarrollo de software y data center. 
+        Somos una empresa dedicada, especializada, comprometida en generar bienestar, confianza a nuestros clientes, haciéndolos sentir seguros de que su información estará salvaguardada, disponible para ellos en todo momento. 
+        <br>Con más de 20 años de experiencia, ACI es una organización centrada en ciberseguridad, infraestructura, desarrollo de software, data center. 
         Nos dedicamos a ofrecer excelentes servicios tecnológicos con el más alto nivel de calidad.
       </p>
 
-      <h2>MISIÓN</h2>
-      <p>
-        Proporcionar soluciones tecnológicas innovadoras y servicios de alta calidad que impulsen el éxito y la seguridad de nuestros clientes en un mundo digital en constante evolución. 
-        Nos dedicamos a ofrecer soluciones integrales en tecnologías de la información, ciberseguridad, desarrollo, infraestructura y datacenter.
-      </p>
-      <p>
-        Adaptadas a las necesidades específicas de cada cliente y respaldadas por un compromiso inquebrantable con la excelencia y la satisfacción con los resultados. 
-        Esforzándonos por ser un socio estratégico de confianza para nuestros clientes, trabajando en estrecha colaboración para comprender sus desafíos.
-      </p>
-
-      <h2>VISIÓN</h2>
-      <p>
-        Ser líderes reconocidos en el sector de tecnologías de la información, ciberseguridad, desarrollo de software, infraestructura y datacenter, tanto en México como a nivel internacional. 
-        Nos comprometemos a mantenernos a la vanguardia de las últimas tendencias y avances tecnológicos, garantizando que nuestras soluciones sean siempre relevantes, efectivas y adaptadas a las necesidades cambiantes del mercado. 
-        Buscamos establecer relaciones sólidas y duraderas con nuestros clientes, basadas en la confianza, la integridad y la excelencia en el servicio.
-      </p>
+      <div class="mision-vision-section">
+        
+        <div class="mision-vision-item">
+          <h2>MISIÓN</h2>
+          <p>
+            Proporcionar soluciones tecnológicas innovadoras, servicios de alta calidad que impulsen el éxito, la seguridad de nuestros clientes en un mundo digital en constante evolución. 
+            Nos dedicamos a ofrecer soluciones integrales en tecnologías de la información, ciberseguridad, desarrollo, infraestructura, datacenter.
+          </p>
+          <p>
+            Adaptadas a las necesidades específicas de cada cliente, respaldadas por un compromiso inquebrantable con la excelencia, la satisfacción con los resultados. 
+            Esforzándonos por ser un socio estratégico de confianza.
+          </p>
+        </div>
+        
+        <div class="mision-vision-item">
+          <h2>VISIÓN</h2>
+          <p>
+            Ser líderes reconocidos en el sector de tecnologías de la información, ciberseguridad, desarrollo de software, infraestructura, datacenter, tanto en México como a nivel internacional. 
+            Nos comprometemos a mantenernos a la vanguardia de las últimas tendencias, avances tecnológicos.
+          </p>
+          <p>
+            Buscamos establecer relaciones sólidas, duraderas con nuestros clientes, basadas en la confianza, la integridad, la excelencia en el servicio.
+          </p>
+        </div>
+      </div>
+      
     </section>
 
-    <!-- VALORES -->
     <section class="valores">
       <h2>VALORES</h2>
       <div class="grid-valores">
@@ -75,68 +48,27 @@
           <h3>Integridad</h3>
           <p>Actuamos con integridad en todas nuestras operaciones y relaciones comerciales. Nos comprometemos a ser honestos, éticos y transparentes en todo momento.</p>
         </div>
-
         <div class="valor-item">
           <h3>Innovación</h3>
-          <p>Fomentamos la innovación y la creatividad en nuestro trabajo diario. Buscamos constantemente nuevas formas de abordar los desafíos tecnológicos y desarrollar soluciones únicas que agreguen valor a nuestros clientes.</p>
+          <p>Fomentamos la innovación y la creatividad en nuestro trabajo diario. Buscamos constantemente nuevas formas de abordar los desafíos tecnológicos y desarrollar soluciones únicas.</p>
         </div>
-
         <div class="valor-item">
           <h3>Seguridad</h3>
-          <p>La seguridad es nuestra prioridad principal. Nos comprometemos a proteger los activos digitales de nuestros clientes y garantizar la confidencialidad, integridad y disponibilidad de la información en todo momento.</p>
+          <p>La seguridad es nuestra prioridad principal. Nos comprometemos a proteger los activos digitales de nuestros clientes y garantizar la confidencialidad e integridad de la información.</p>
         </div>
-
         <div class="valor-item">
           <h3>Colaboración</h3>
           <p>Valoramos la colaboración y el trabajo en equipo. Fomentamos un entorno donde todos los miembros puedan contribuir con sus ideas y habilidades únicas para lograr objetivos comunes.</p>
         </div>
-
         <div class="valor-item">
           <h3>Compromiso con el cliente</h3>
-          <p>Estamos comprometidos a satisfacer las necesidades y expectativas de nuestros clientes, comprendiendo sus desafíos y ofreciendo soluciones personalizadas orientadas a resultados.</p>
+          <p>Estamos comprometidos a satisfacer las necesidades y expectativas de nuestros clientes, comprendiendo sus desafíos y ofreciendo soluciones personalizadas.</p>
         </div>
-
         <div class="valor-item">
           <h3>Aprendizaje continuo</h3>
           <p>Promovemos el aprendizaje y el desarrollo profesional continuo de nuestro equipo, manteniéndonos actualizados con las últimas tendencias tecnológicas.</p>
         </div>
       </div>
     </section>
-  </main>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
-    </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
-
-  <!-- SCRIPTS -->
-  <script>
-    // --- Script del Navbar Responsive ---
-    const menuToggle = document.getElementById('menu-toggle');
-    const navMenu = document.querySelector('.navbar-menu');
-    const dropdownToggle = document.querySelector('.dropdown-toggle');
-    const dropdownMenu = document.querySelector('.dropdown-menu');
-
-    if (menuToggle) {
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('open');
-      });
-    }
-
-    if (dropdownToggle && dropdownMenu) {
-      dropdownToggle.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768 || navMenu.classList.contains('active')) {
-          e.preventDefault();
-          dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-        }
-      });
-    }
-  </script>
-</body>
-</html>
+{% endblock %}
