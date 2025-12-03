@@ -32,6 +32,19 @@ body.light-mode {
   --map-filter: grayscale(0);
 }
 
+p {
+  /* Mantiene el justificado que pediste */
+  text-align: justify;
+  
+  /* SOLUCIÓN: Separación silábica automática */
+  -webkit-hyphens: auto; /* Para Safari y navegadores basados en WebKit antiguos */
+  -ms-hyphens: auto;     /* Para versiones antiguas de IE/Edge */
+  hyphens: auto;         /* Estándar moderno */
+  
+  /* Opcional: Ayuda en móviles si una palabra es excesivamente larga y no tiene guiones */
+  overflow-wrap: break-word; 
+}
+
 /*
 ===========================================
   2. RESETEO GLOBAL Y ESTILOS BASE
@@ -1308,4 +1321,17 @@ body.dark-mode .info-wrapper {
   .solucion-item {
     padding: 1.5rem;
   }
+}
+
+p {
+  /* Mantiene el justificado que pediste */
+  text-align: justify;
+  
+  /* SOLUCIÓN: Separación silábica automática */
+  -webkit-hyphens: auto; /* Para Safari y navegadores basados en WebKit antiguos */
+  -ms-hyphens: auto;     /* Para versiones antiguas de IE/Edge */
+  hyphens: auto;         /* Estándar moderno */
+  
+  /* Opcional: Ayuda en móviles si una palabra es excesivamente larga y no tiene guiones */
+  overflow-wrap: break-word; 
 }
