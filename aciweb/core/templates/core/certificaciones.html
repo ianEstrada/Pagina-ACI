@@ -1,141 +1,84 @@
+{% extends 'core/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Certificaciones - ACIBERSEGURIDAD</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
 
-  <!-- Navbar -->
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}" class="active">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
-      </ul>
-    </nav>
-  </header>
+{% block title %}Certificaciones - ACIBERSEGURIDAD{% endblock %}
 
-  <!-- Imagen de portada -->
-  <section class="banner-certificaciones">
-    <img src="{% static 'img/certificaciones.png' %}" alt="Certificaciones y Marcas">
-  </section>
+{% block content %}
 
-  <!-- Texto descriptivo -->
-  <section class="texto-certificaciones">
-    <p>
-      Nos enorgullece colaborar con algunas de las certificaciones y marcas más reconocidas en el campo de la tecnología, la ciberseguridad y la infraestructura. Estas asociaciones nos permiten ofrecer a nuestros clientes soluciones y servicios de la más alta calidad, respaldados por la experiencia y el reconocimiento de líderes de la industria.
-    </p>
-    <p>
-      Además, trabajamos en estrecha colaboración con marcas reconocidas en el sector, incluyendo fabricantes de hardware y software, proveedores de servicios en la nube y empresas de seguridad cibernética líderes en el mercado. Estas asociaciones nos permiten ofrecer a nuestros clientes acceso a las últimas tecnologías y soluciones, garantizando la máxima eficiencia, seguridad y rendimiento en sus operaciones empresariales.
-    </p>
-  </section>
+    <section class="banner-certificaciones">
+      <img src="{% static 'img/cert.png' %}" alt="Certificaciones y Marcas Aliadas">
+    </section>
 
-  <!-- Sección de Marcas -->
-  <section class="marcas">
-    <h2>MARCAS</h2>
+    <div class="service-layout">
+        <section class="texto-certificaciones">
+          <h1 class="service-title">Certificaciones y Marcas</h1>
+          <p class="intro-text">
+            Nos enorgullece colaborar con algunas de las certificaciones, marcas más reconocidas en el campo de la tecnología, la ciberseguridad, la infraestructura. Estas asociaciones nos permiten ofrecer a nuestros clientes soluciones, servicios de la más alta calidad, respaldados por la experiencia, el reconocimiento de líderes de la industria.
+          </p>
+        </section>
 
-    <div class="grid-marcas">
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/dahua.png' %}" alt="Dahua">
-        <p>Soluciones avanzadas en videovigilancia, control de acceso y seguridad perimetral con tecnología inteligente.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/hp.png' %}" alt="HP">
-        <p>Innovación en hardware empresarial, servidores, equipos de alto rendimiento y soluciones de impresión profesional.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/aws.png' %}" alt="AWS">
-        <p>Plataforma líder en servicios de nube, infraestructura escalable y seguridad de datos de clase mundial.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/a10.png' %}" alt="A10 Networks">
-        <p>Protección avanzada contra ataques DDoS y optimización de redes empresariales de alto rendimiento.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/acronis.png' %}" alt="Acronis">
-        <p>Soluciones de respaldo, recuperación y protección cibernética con tecnología de nube segura e integrada.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/cisco.png' %}" alt="Cisco">
-        <p>Líder global en redes, conectividad, ciberseguridad y colaboración empresarial avanzada.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/eset.png' %}" alt="ESET">
-        <p>Protección antivirus y seguridad de endpoints confiable para empresas y usuarios corporativos.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/fortinet.png' %}" alt="Fortinet">
-        <p>Seguridad de red integral con firewalls, protección avanzada y soluciones SD-WAN empresariales.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/ionos.png' %}" alt="IONOS">
-        <p>Servicios de alojamiento web, servidores dedicados y soluciones cloud seguras para empresas modernas.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/lenovo.png' %}" alt="Lenovo">
-        <p>Fabricante líder de servidores, estaciones de trabajo y equipos empresariales de alto rendimiento.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/nvidia.png' %}" alt="NVIDIA">
-        <p>Innovación en inteligencia artificial, procesamiento gráfico y aceleración computacional para data centers.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/sonicwall.png' %}" alt="SonicWall">
-        <p>Firewalls de nueva generación y protección avanzada contra amenazas en tiempo real.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/syscom.png' %}" alt="SYSCOM">
-        <p>Distribuidor líder en soluciones de seguridad, telecomunicaciones y automatización industrial.</p>
-      </div>
-
-      <div class="marca-item">
-        <img src="{% static 'img/marcas/vmware.png' %}" alt="VMware">
-        <p>Virtualización, gestión de nube y soluciones de infraestructura híbrida para entornos empresariales.</p>
-      </div>
+        <section class="marcas">
+          <h2>MARCAS</h2>
+          <div class="grid-marcas">
+            
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Dahua_Technology_logo.svg' %}" alt="Dahua">
+                <p> Soluciones avanzadas en videovigilancia, control de acceso, seguridad perimetral con tecnología inteligente.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/HP_logo_2025.svg' %}" alt="HP">
+                <p> Innovación en hardware empresarial, servidores, equipos de alto rendimiento, soluciones de impresión profesional.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/AWS.svg' %}" alt="AWS">
+                <p>Plataforma líder en servicios de nube, infraestructura escalable, seguridad de datos de clase mundial.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/a10.png' %}" alt="A10 Networks">
+                <p> Protección avanzada contra ataques DDoS, optimización de redes empresariales de alto rendimiento.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Acronis-logo.svg' %}" alt="Acronis">
+                <p>Soluciones de respaldo, recuperación, protección cibernética con tecnología de nube segura, integrada.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Cisco_logo.svg' %}" alt="Cisco">
+                <p>Líder global en redes, conectividad, ciberseguridad, colaboración empresarial avanzada.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/ESET_logo.svg' %}" alt="ESET">
+                <p>Protección antivirus, seguridad de endpoints confiable para empresas, usuarios corporativos.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img\marcas\v2\Fortinet_logo.svg' %}" alt="Fortinet">
+                <p>Seguridad de red integral con firewalls, protección avanzada, soluciones SD-WAN empresariales.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img\marcas\v2\Ionos_Logo_2022.svg' %}" alt="IONOS">
+                <p>Servicios de alojamiento web, servidores dedicados, soluciones cloud seguras para empresas modernas.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Lenovo_logo_2015.svg' %}" alt="Lenovo">
+                <p>Fabricante líder de servidores, estaciones de trabajo, equipos empresariales de alto rendimiento.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Nvidia_logo.svg' %}" alt="NVIDIA">
+                <p>Innovación en inteligencia artificial, procesamiento gráfico, aceleración computacional para data centers.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/SonicWall_logo.svg' %}" alt="SonicWall">
+                <p>Firewalls de nueva generación, protección avanzada contra amenazas en tiempo real.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/syscom.svg' %}" alt="SYSCOM">
+                <p>Distribuidor líder en soluciones de seguridad, telecomunicaciones, automatización industrial.</p>
+            </div>
+            <div class="marca-item">
+                <img src="{% static 'img/marcas/v2/Vmware.svg' %}" alt="VMware">
+                <p>Virtualización, gestión de nube, soluciones de infraestructura híbrida para entornos empresariales.</p>
+            </div>
+          </div>
+        </section>
     </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
-    </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
-
-</body>
-</html>
+{% endblock %}

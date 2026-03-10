@@ -1,225 +1,133 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
+{% extends 'core/base.html' %}
 {% load static %}
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>COMENIUS</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo'%}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-                <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
-      </ul>
-      <div class="menu-toggle" id="menu-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </nav>
-  </header>
 
-  <!-- Carrusel -->
- <!--- <section class="carousel">
-    <div class="carousel-track">
-      <img src="img/cybersecCar.png" alt="Ciberseguridad" class="active">
-      <img src="img/datacenterCar.png" alt="Data Center">
-      <img src="img/desarrolloCar.png" alt="Desarrollo">
-      <img src="img/infraestructureCar.png" alt="Infraestructura">
-    </div>
-  </section>-->
+{% block content %}
 
-  <!-- Video de portada -->
-  <section class="video-banner">
-    <video autoplay muted loop playsinline>
-      <source src="{% static 'img/videos/videoInicio.mp4' %}" type="video/mp4">
+<section class="video-banner">
+    <video id="banner-video" autoplay muted loop playsinline
+      data-video-dark="{% static 'img/videos/videoInicionuevo.mp4' %}"
+      data-video-light="{% static 'img/videos/videoinicioclaro.mp4' %}">
+      
+      <source id="video-source" src="{% static 'img/videos/videoInicionuevo.mp4' %}" type="video/mp4">
+      
       Tu navegador no soporta la reproducción de video.
     </video>
-  </section>
+    
+    <div class="hero-content">
+      <h1>Soluciones Digitales para la Próxima Era</h1>
+      <p>Protegemos y potenciamos tu infraestructura con ciberseguridad avanzada y desarrollo de software a medida.</p>
+      <a href="{% url 'contact' %}" class="cta-button">Contáctanos Ahora</a>
+    </div>
+</section>
 
-
-  <!-- Soluciones -->
-  <section class="soluciones">
+<section class="soluciones">
     <h2>SOLUCIONES</h2>
     <div class="soluciones-grid">
+      
       <div class="solucion-item">
         <img src="{% static 'img/ciberseguridad.png' %}" alt="Ciberseguridad">
         <h3>CIBERSEGURIDAD</h3>
-        <ul>
-          <li><a href="{% url 'ciberseguridad' %}#seguridad">Seguridad</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#atp">ATP</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#deteccion">Detección</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#auditorias">Auditoría de Redes</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#ids">Sistemas Detectores de Intrusos</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#vulnerabilidades">Análisis de Vulnerabilidades</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#administracion">Administración de la Seguridad Informática</a></li>
-          <li><a href="{% url 'ciberseguridad' %}#siem">Software SIEM</a></li>
-        </ul>
+        <p>
+          Protección integral, detección avanzada de amenazas, auditorías, análisis de vulnerabilidades para blindar sus activos digitales.
+        </p>
+        <a href="{% url 'ciberseguridad' %}" class="btn-solucion">Ver servicios</a>
       </div>
+
       <div class="solucion-item">
         <img src="{% static 'img/infraestructura.png' %}" alt="Infraestructura">
         <h3>INFRAESTRUCTURA</h3>
-        <ul>
-          <li><a href="{% url 'infraestructura' %}#wifi">WiFi</a></li>
-          <li><a href="{% url 'infraestructura' %}#cableado">Cableado Estructurado</a></li>
-          <li><a href="{% url 'infraestructura' %}#cctv">CCTV</a></li>
-          <li><a href="{% url 'infraestructura' %}#redes">Instalación y Configuración de Redes</a></li>
-          <li><a href="{% url 'infraestructura' %}#servidores">Servidores</a></li>
-          <li><a href="{% url 'infraestructura' %}#ztna">Redes ZTNA</a></li>
-          <li><a href="{% url 'infraestructura' %}#soporte">Soporte Técnico</a></li>
-          <li><a href="{% url 'infraestructura' %}#mantenimiento">Mantenimiento de Infraestructura</a></li>
-        </ul>
+        <p>
+          Diseño e implementación de redes WiFi, cableado estructurado, CCTV, servidores. Ofrecemos soporte, mantenimiento ZTNA.
+        </p>
+        <a href="{% url 'infraestructura' %}" class="btn-solucion">Ver servicios</a>
       </div>
+
       <div class="solucion-item">
         <img src="{% static 'img/datacenter.png' %}" alt="Data Center">
         <h3>DATACENTER</h3>
-        <ul>
-          <li><a href="{% url 'datacenter' %}#servidores">Servidores</a></li>
-          <li><a href="{% url 'datacenter' %}#aws">AWS</a></li>
-          <li><a href="{% url 'datacenter' %}#acronis">Acronis</a></li>
-          <li><a href="{% url 'datacenter' %}#seguridad">Seguridad Avanzada</a></li>
-          <li><a href="{% url 'datacenter' %}#disponibilidad">Disponibilidad 24/7</a></li>
-          <li><a href="{% url 'datacenter' %}#escalabilidad">Soluciones Escalables</a></li>
-          <li><a href="{% url 'datacenter' %}#ahorro">Ahorro de Costes y Energía</a></li>
-        </ul>
+        <p>
+          Soluciones robustas en la nube con AWS, backups con Acronis, seguridad avanzada para garantizar disponibilidad 24/7, escalabilidad.
+        </p>
+        <a href="{% url 'datacenter' %}" class="btn-solucion">Ver servicios</a>
       </div>
+
       <div class="solucion-item">
         <img src="{% static 'img/software.png' %}" alt="Desarrollo">
         <h3>DESARROLLO</h3>
-        <ul>
-          <li><a href="{% url 'desarrollo' %}#marketing">Marketing Digital</a></li>
-          <li><a href="{% url 'desarrollo' %}#moviles">Aplicaciones Móviles</a></li>
-          <li><a href="{% url 'desarrollo' %}#empresarial">Desarrollo Empresarial</a></li>
-          <li><a href="{% url 'desarrollo' %}#web">Desarrollo Web</a></li>
-          <li><a href="{% url 'desarrollo' %}#rpa">Soluciones RPA</a></li>
-          <li><a href="{% url 'desarrollo' %}#erp">Sistemas ERP</a></li>
-          <li><a href="{% url 'desarrollo' %}#inventarios">Sistemas de Inventarios y Ventas</a></li>
-          <li><a href="{% url 'desarrollo' %}#ml">Machine Learning e Inteligencia Artificial</a></li>
-        </ul>
+        <p>
+          Creamos aplicaciones web, móviles, empresariales (ERP, RPA). Impulsamos tu negocio con Marketing Digital, IA, Machine Learning.
+        </p>
+        <a href="{% url 'desarrollo' %}" class="btn-solucion">Ver servicios</a>
       </div>
+
     </div>
-  </section>
+</section>
 
-  <!-- Imagen de Por Qué Elegirnos -->
-  <section class="porque-elegirnos">
-    <img src="{% static 'img/porqueElegirnos.png' %}" alt="Por qué elegirnos">
-  </section>
+<section class="porque-elegirnos">
+  <img id="elegirnos-img" 
+       src="{% static 'img/elegirnos3.png' %}" 
+       alt="Por qué elegirnos"
+       data-img-light="{% static 'img/elegirnos3.png' %}"
+       data-img-dark="{% static 'img/elegirnosblack.png' %}"> 
 
-  <!-- Sección de Certificaciones -->
-  <section class="certificaciones">
+</section>
+
+<section class="certificaciones">
     <h2>CERTIFICACIONES</h2>
     <p>
       En nuestra empresa, la calidad no es una promesa, es una garantía. 
-      Contamos con certificaciones nacionales e internacionales que avalan 
-      nuestros procesos, tecnologías y personal. Estas certificaciones reflejan 
-      nuestro compromiso con las mejores prácticas, la seguridad de la información, 
-      la gestión eficiente y el desarrollo de soluciones tecnológicas de alto nivel.
+      Contamos con certificaciones nacionales e internacionales.
     </p>
     <h2>NUESTRAS MARCAS</h2>
-    <img src="{% static 'img/marcas.png' %}" alt="Certificaciones y Marcas">
-  </section>
+    <div class="logo-slider">
+      <div class="logo-track">
+        <img src="{% static 'img/marcas/v2/a10.png' %}" alt="Certificaciones y Marcas">
+        <img src="{% static 'img/marcas/v2/Fortinet_logo.svg' %}" alt="Certificaciones y Marcas">
+        <img src="{% static 'img/marcas/v2/SonicWall_logo.svg' %}" alt="Certificaciones y Marcas"> <!-- Updated path for SonicWall logo -->
+        <img src="{% static 'img/marcas/v2/Acronis-logo.svg' %}" alt="Certificaciones y Marcas"> 
+        <img src="{% static 'img/marcas/v2/HP_logo_2025.svg' %}" alt="Certificaciones y Marcas">
+        <img src="{% static 'img/marcas/v2/Cisco_logo.svg' %}" alt="Certificaciones y Marcas">
+        <img src="{% static 'img/marcas/v2/Lenovo_logo_2015.svg' %}" alt="Certificaciones y Marcas">
+        <img src="{% static 'img/marcas/v2/nvidia_logo.svg' %}" alt="NVIDIA"> <!-- Updated alt text for clarity -->
+        <img src="{% static 'img/marcas/v2/syscom.svg' %}" alt="Certificaciones y Marcas"> <!-- New logo added -->
+        <img src="{% static 'img/marcas/v2/Dahua_Technology_logo.svg' %}" alt="Dahua"> <!-- Updated path for clarity -->
+        <img src="{% static 'img/marcas/v2/Vmware.svg' %}" alt="VMware"> <!-- Updated path for VMware logo -->
 
-  <!-- Sección de Contacto con Google Maps -->
-  <section class="contacto-maps">
+        <img src="{% static 'img/marcas/v2/a10.png' %}" alt="A10 Networks"> <!-- Updated path for A10 Networks logo -->
+        <img src="{% static 'img/marcas/v2/Fortinet_logo.svg' %}" alt="Fortinet"> <!-- Updated path for Fortinet logo -->
+        <img src="{% static 'img/marcas/v2/SonicWall_logo.svg' %}" alt="SonicWall"> <!-- Updated path for SonicWall logo -->
+        <img src="{% static 'img/marcas/v2/Acronis-logo.svg' %}" alt="Acronis"> 
+        <img src="{% static 'img/marcas/v2/HP_logo_2025.svg' %}" alt="HP"> <!-- Updated path for HP logo -->
+        <img src="{% static 'img/marcas/v2/Cisco_logo.svg' %}" alt="Cisco"> <!-- Updated path for Cisco logo -->
+        <img src="{% static 'img/marcas/v2/Lenovo_logo_2015.svgo.svg' %}" alt="Lenovo">
+        <img src="{% static 'img/marcas/v2/nvidia_logo.svg' %}" alt="NVIDIA">
+        <img src="{% static 'img/marcas/v2/syscom.svg' %}" alt="SYSCOM">
+        <img src="{% static 'img/marcas/v2/Dahua_Technology_logo.svg' %}" alt="Dahua">
+        <img src="{% static 'img/marcas/v2/Vmware.svg' %}" alt="VMware">
+    </div>
+</section>
+
+<section class="contacto-maps">
+    <h2>CONTACTO</h2>
     <div class="contacto-contenido">
-      <!-- Mapa -->
-      <div class="contacto-mapa">
-        <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3360.319338007853!2d-117.01735812353364!3d32.525732201138214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9493057df4d9d%3A0xa3c39fbb8cf86d!2sBlvd.%20Agua%20Caliente%209956%2C%20Tijuana%2C%20B.C.!5e0!3m2!1ses!2smx!4v1696286400000!5m2!1ses!2smx" 
-          width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" 
-          referrerpolicy="no-referrer-when-downgrade">
-        </iframe>
-      </div>
-
-      <!-- Información de contacto -->
       <div class="contacto-info">
+        <h3>Dirección de oficina</h3>
+        <p>Blvd. Agua Caliente 9956, Corporativo Torela, Piso 5, 22044 Tijuana, Península de Baja California, México</p>
+        
         <h3>Correo electrónico</h3>
         <p>info@aciberseguridad.com</p>
 
-        <h3>Dirección de oficina</h3>
-        <p>Blvd. Agua Caliente 9956, Corporativo Torela, Piso 5,  
-        22044 Tijuana, Península de Baja California, México</p>
+        <h3>Número telefónico</h3>
+        <p>+52 (664) 8909298</p>
 
         <h3>Horario de atención</h3>
         <p>Lunes a viernes de 9:00 am a 7:00 pm</p>
-
-        <h3>Número telefónico</h3>
-        <p>+52 (664) 8909298</p>
+      </div>
+      
+      <div class="contacto-mapa">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3364.2993634566797!2d-117.02037307434789!3d32.51815067377283!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80d9495a29d23527%3A0xaf8913b0a6ae1f6!2sTorela%20Corporativo!5e0!3m2!1ses-419!2smx!4v1761761717995!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
-  </section>
+</section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
-    </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
-
-
-<script>
-  // --- Script del Carrusel ---
-  const slides = document.querySelectorAll(".carousel img");
-  let current = 0;
-
-  function showNextSlide() {
-    slides[current].classList.remove("active");
-    current = (current + 1) % slides.length;
-    slides[current].classList.add("active");
-  }
-
-  setInterval(showNextSlide, 3000); // cambia cada 3 segundos
-
-  // --- Script del Navbar Responsive ---
-  const menuToggle = document.getElementById('menu-toggle');
-  const navMenu = document.querySelector('.navbar-menu');
-  const dropdownToggle = document.querySelector('.dropdown-toggle');
-  const dropdownMenu = document.querySelector('.dropdown-menu');
-
-  if (menuToggle) {
-    // 1. Alternar el menú principal al hacer clic en la hamburguesa
-    menuToggle.addEventListener('click', () => {
-      navMenu.classList.toggle('active');
-      menuToggle.classList.toggle('open')
-  
-    });
-  }
-
-
-  if (dropdownToggle && dropdownMenu) {
-    // 2. Alternar el submenú (Dropdown) al hacer clic en "Servicios" en móvil
-    dropdownToggle.addEventListener('click', (e) => {
-      // Solo aplica la lógica del dropdown en móvil (o cuando el menú está visible)
-      if (window.innerWidth <= 768 || navMenu.classList.contains('active')) {
-        e.preventDefault(); 
-        // Alternar la visibilidad del dropdown
-        dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
-      }
-    });
-  }
-</script>
-
-</body>
-</html>
+{% endblock %}

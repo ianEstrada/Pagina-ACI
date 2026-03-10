@@ -1,0 +1,77 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>{% block title %}ACI - Soluciones de Ciberseguridad e Infraestructura{% endblock %}</title>
+
+  <link rel="icon" type="image/x-icon" href="{% static 'img/logo.png' %}">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{% static 'css/new.css' %}">
+  
+  {% block extra_css %}{% endblock %}
+</head>
+<body class="light-mode">
+
+  <header>
+    <nav class="navbar">
+      <div class="navbar-left">
+        <a href="{% url 'index' %}">
+          <img src="{% static 'img/logo.png' %}" alt="ACI Logo" class="logo">
+        </a>
+      </div>
+      <ul class="navbar-menu" id="nav-menu">
+        <li><a href="{% url 'index' %}">Inicio</a></li>
+        <li class="dropdown">
+          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios</a>
+          <ul class="dropdown-menu">
+            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
+            <li><a href="{% url 'infraestructura' %}">Infraestructura</a></li>
+            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
+            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
+          </ul>
+        </li>
+        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
+        <li><a href="{% url 'contact' %}">Contacto</a></li>
+        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
+      </ul>
+      
+      <div class="theme-switch-wrapper">
+        <label class="theme-switch" for="theme-toggle">
+          <input type="checkbox" id="theme-toggle" />
+          <span class="slider round"></span>
+        </label>
+      </div>
+      <div class="menu-toggle" id="menu-toggle">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+      {% block content %}
+      {% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="{% url 'terminos' %}">Términos y condiciones</a>
+      <a href="{% url 'cookies' %}">Administración de cookies</a>
+      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
+    </div>
+    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
+  </footer>
+
+<script src="{% static 'js/main.js' %}"></script>
+{% block extra_js %}{% endblock %}
+
+</body>
+</html>

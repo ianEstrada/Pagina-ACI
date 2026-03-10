@@ -1,159 +1,60 @@
+{% extends 'core/base.html' %}
 {% load static %}
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infraestructura - ACIBERSEGURIDAD</title>
-  <link rel="stylesheet" href="{% static 'css/style_v2.css' %}">
-</head>
-<body>
-  <!-- NAVBAR -->
-  <header>
-    <nav class="navbar">
-      <div class="navbar-left">
-        <a href="{% url 'index' %}">
-          <img src="{% static 'img/ACI.png' %}" alt="ACI Logo" class="logo">
-        </a>
-      </div>
-      <ul class="navbar-menu">
-        <li><a href="{% url 'index' %}">Inicio</a></li>
-        <li class="dropdown">
-          <a href="{% url 'servicios' %}" class="dropdown-toggle">Servicios ▾</a>
-          <ul class="dropdown-menu">
-            <li><a href="{% url 'ciberseguridad' %}">Ciberseguridad</a></li>
-            <li><a href="{% url 'infraestructura' %}" class="active">Infraestructura</a></li>
-            <li><a href="{% url 'datacenter' %}">Datacenter</a></li>
-            <li><a href="{% url 'desarrollo' %}">Desarrollo de Software</a></li>
-          </ul>
-        </li>
-        <li><a href="{% url 'certificaciones' %}">Certificaciones</a></li>
-        <li><a href="{% url 'contact' %}">Contacto</a></li>
-        <li><a href="{% url 'about' %}">Quiénes Somos</a></li>
-      </ul>
-      <div class="menu-toggle" id="menu-toggle">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </div>
-    </nav>
-  </header>
 
-  <!-- BANNER -->
+{% block title %}ACI - Soluciones de Infraestructura{% endblock %}
+
+{% block content %}
+
   <figure class="service-banner-visual">
-    <img src="{% static 'img/infraestructuraV.png' %}" alt="Ilustración de servicios de Infraestructura de TI">
+    <img src="{% static 'img/INFR.png' %}" alt="Ilustración de servicios de Infraestructura de TI">
   </figure>
 
-  <!-- CONTENIDO PRINCIPAL -->
-  <main class="service-layout-single"> 
-    <article class="service-content">
-      <h1 class="service-title">Infraestructura</h1>
-      <p class="intro-text">
-        Construimos la base tecnológica de tu empresa. Desde redes robustas hasta servidores eficientes, diseñamos e implementamos soluciones de infraestructura que garantizan rendimiento, escalabilidad y continuidad operativa.
-      </p>
-      
-      <section id="wifi" class="service-section">
+  <div class="service-layout"> 
+    
+    <h1 class="service-title">Infraestructura</h1>
+    <p class="intro-text">
+      Construimos la base tecnológica de tu empresa. Desde redes robustas hasta servidores eficientes, diseñamos e implementamos soluciones de infraestructura que garantizan rendimiento, escalabilidad, continuidad operativa.
+    </p>
+    
+    <div class="service-grid">
+
+      <section id="wifi" class="service-card">
         <img src="{% static 'img/infra/wifi.png' %}" alt="Icono de WiFi" class="section-icon">
-        <div class="section-card">
-          <h2>WiFi</h2>
-          <p>Diseñamos e implementamos redes inalámbricas de alta velocidad y cobertura total, garantizando una conexión estable y segura para tus colaboradores y clientes.</p>
-        </div>
+        <h3>WiFi</h3>
+        <p>Diseñamos e implementamos redes inalámbricas de alta velocidad, cobertura total, garantizando una conexión estable, segura para tus colaboradores, clientes.</p>
       </section>
 
-      <section id="cableado" class="service-section">
+      <section id="cableado" class="service-card">
         <img src="{% static 'img/infra/cableado.png' %}" alt="Icono de Cableado Estructurado" class="section-icon">
-        <div class="section-card">
-          <h2>Cableado Estructurado</h2>
-          <p>Instalamos sistemas de cableado organizado y certificado que forman la columna vertebral de tu red, asegurando la máxima velocidad y fiabilidad en la transmisión de datos.</p>
-        </div>
+        <h3>Cableado Estructurado</h3>
+        <p>Instalamos sistemas de cableado organizado, certificado que forman la columna vertebral de tu red, asegurando la máxima velocidad, fiabilidad en la transmisión de datos.</p>
       </section>
 
-      <section id="cctv" class="service-section">
+      <section id="cctv" class="service-card">
         <img src="{% static 'img/infra/cctv.png' %}" alt="Icono de CCTV" class="section-icon">
-        <div class="section-card">
-          <h2>CCTV</h2>
-          <p>Implementamos sistemas de videovigilancia avanzados con tecnología IP para proteger tus activos, monitorear instalaciones y garantizar la seguridad de tu entorno.</p>
-        </div>
+        <h3>CCTV</h3>
+        <p>Implementamos sistemas de videovigilancia avanzados con tecnología IP para proteger tus activos, monitorear instalaciones, garantizar la seguridad de tu entorno.</p>
       </section>
 
-      <section id="redes" class="service-section">
+      <section id="redes" class="service-card">
         <img src="{% static 'img/infra/redes.png' %}" alt="Icono de Instalación de Redes" class="section-icon">
-        <div class="section-card">
-          <h2>Instalación y Configuración de Redes</h2>
-          <p>Configuramos routers, switches y firewalls para crear redes LAN y WAN eficientes y seguras, optimizadas para el rendimiento que tu negocio necesita.</p>
-        </div>
+        <h3>Instalación y Configuración de Redes</h3>
+        <p>Configuramos routers, switches, firewalls para crear redes LAN, WAN eficientes, seguras, optimizadas para el rendimiento que tu negocio necesita.</p>
       </section>
 
-      <section id="servidores" class="service-section">
-        <img src="{% static 'img/infra/servidores.png' %}" alt="Icono de Servidores" class="section-icon">
-        <div class="section-card">
-          <h2>Servidores</h2>
-          <p>Implementamos y administramos servidores físicos y virtuales, asegurando la disponibilidad de tus aplicaciones críticas y la centralización de tu información.</p>
-        </div>
+      <section id="servidores" class="service-card">
+        <img src="{% static 'img\data\servidores.png' %}" alt="Icono de Servidores" class="section-icon">
+        <h3>Servidores</h3>
+        <p>Implementamos, administramos servidores físicos, virtuales, asegurando la disponibilidad de tus aplicaciones críticas, la centralización de tu información.</p>
       </section>
 
-      <section id="ztna" class="service-section">
-        <img src="{% static 'img/infra/ztna.png' %}" alt="Icono de Redes ZTNA" class="section-icon">
-        <div class="section-card">
-          <h2>Redes ZTNA (Zero Trust Network Access)</h2>
-          <p>Modernizamos tu seguridad de red con un enfoque de "confianza cero", donde cada solicitud de acceso es verificada, protegiendo tus datos sin importar dónde se encuentren tus usuarios.</p>
-        </div>
-      </section>
-
-      <section id="soporte" class="service-section">
-        <img src="{% static 'img/infra/soporte.png' %}" alt="Icono de Soporte Técnico" class="section-icon">
-        <div class="section-card">
-          <h2>Soporte Técnico</h2>
-          <p>Ofrecemos asistencia técnica especializada para resolver incidencias, mantener tus sistemas funcionando y asegurar la continuidad de tus operaciones diarias.</p>
-        </div>
-      </section>
-
-      <section id="mantenimiento" class="service-section">
+      <section id="mantenimiento" class="service-card">
         <img src="{% static 'img/infra/mantenimiento.png' %}" alt="Icono de Mantenimiento de Infraestructura" class="section-icon">
-        <div class="section-card">
-          <h2>Mantenimiento de Infraestructura</h2>
-          <p>Realizamos mantenimiento proactivo y preventivo de tus equipos de red y servidores para minimizar fallos, optimizar el rendimiento y extender la vida útil de tu inversión.</p>
-        </div>
+        <h3>Mantenimiento de Infraestructura</h3>
+        <p>Realizamos mantenimiento proactivo, preventivo de tus equipos de red, servidores para minimizar fallos, optimizar el rendimiento, extender la vida útil de tu inversión.</p>
       </section>
 
-    </article>
-  </main>
+    </div> 
+  </div>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="{% url 'terminos' %}">Términos y condiciones</a>
-      <a href="{% url 'cookies' %}">Administración de cookies</a>
-      <a href="{% url 'aviso-legal' %}">Aviso legal</a>
-    </div>
-    <p>© 2025 ACIBERSEGURIDAD. Todos los derechos reservados.</p>
-  </footer>
-
-  <!-- SCRIPT NAVBAR RESPONSIVE -->
-  <script>
-    const menuToggle = document.getElementById('menu-toggle');
-    const navMenu = document.querySelector('.navbar-menu');
-    const dropdownToggle = document.querySelector('.dropdown-toggle');
-    const dropdownMenu = document.querySelector('.dropdown-menu');
-  
-    if (menuToggle) {
-      menuToggle.addEventListener('click', () => {
-        navMenu.classList.toggle('active');
-        menuToggle.classList.toggle('open');
-        if (!navMenu.classList.contains('active') && dropdownMenu)
-          dropdownMenu.style.display = 'none';
-      });
-    }
-  
-    if (dropdownToggle && dropdownMenu) {
-      dropdownToggle.addEventListener('click', (e) => {
-        if (window.innerWidth <= 768) { 
-          e.preventDefault(); 
-          dropdownMenu.style.display =
-            dropdownMenu.style.display === 'block' ? 'none' : 'block';
-        }
-      });
-    }
-  </script>
-</body>
-</html>
+{% endblock %}
