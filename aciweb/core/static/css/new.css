@@ -464,6 +464,9 @@ body.light-mode .solucion-item:hover {
   margin: 0 auto 3rem auto;
   font-size: 1.1rem;
 }
+.certificaciones .intro-text {
+  text-align: justify !important;
+}
 
 /* Marquesina de Logos */
 .logo-slider {
@@ -636,7 +639,7 @@ body.light-mode .service-banner-visual img {
 .intro-text {
   font-size: 1.rem;
   line-height: 1.7;
-  text-align: center;
+  text-align: justify;
   max-width: 100%;
   margin: 0 auto 4rem auto;
   color: var(--color-text-primary);
@@ -648,7 +651,7 @@ body.light-mode .service-banner-visual img {
   margin-bottom: 4rem;
 }
 .intro-servicios .service-title {
-  text-align: center;
+  text-align: justify;
   justify-content: center;
   margin-bottom: 4rem;
 }
@@ -895,11 +898,13 @@ body.light-mode .service-banner-visual img {
   margin: 0 auto;
   padding: 0 0;
   color: var(--color-text-primary);
+  text-align: justify;
 }
 .texto-certificaciones p {
   font-size: 1.1rem;
   line-height: 1.7;
   margin-bottom: 4rem;
+  text-align: justify;
 }
 .marcas{
   width: 100%;
@@ -1071,7 +1076,8 @@ body.dark-mode .info-wrapper {
 .footer p {
   font-size: 0.9rem;
   margin: 0 auto;
-  justify-content: center;
+  text-align: center;
+  justify-content: center !important;
 }
 
 /*
@@ -1326,12 +1332,10 @@ body.dark-mode .info-wrapper {
 p {
   /* Mantiene el justificado que pediste */
   text-align: justify;
-  
-  /* SOLUCIÓN: Separación silábica automática */
   -webkit-hyphens: auto; /* Para Safari y navegadores basados en WebKit antiguos */
   -ms-hyphens: auto;     /* Para versiones antiguas de IE/Edge */
   hyphens: auto;         /* Estándar moderno */
-  
-  /* Opcional: Ayuda en móviles si una palabra es excesivamente larga y no tiene guiones */
   overflow-wrap: break-word; 
+  margin: 0;
+  line-height: 1.5;
 }
