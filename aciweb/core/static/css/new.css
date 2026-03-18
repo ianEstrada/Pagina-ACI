@@ -17,7 +17,7 @@
   --color-white: #ffffff;
   --color-light-text: #ccd6f6;
   --map-filter: grayscale(0.9) invert(1) brightness(0.8);
-  --nav-height: 70px;
+  --nav-height: 100px;
 }
 
 /* --- MODO CLARO (Secundario) --- */
@@ -139,7 +139,7 @@ header {
   height: var(--nav-height);
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 1rem;
+  padding: 0 2rem;
 }
 
 .navbar-left {
@@ -150,11 +150,22 @@ header {
 }
 
 .logo {
-  height: 95px;
-  width: auto;
-  margin-top: 19px;
-  transform: translateX(-00px);
-  transition: filter 0.3s ease;
+  height: 125px;
+  margin-top: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-heading);
+  line-height: 1.2;
+  max-width: 250px;
 }
 
 .navbar-menu {
