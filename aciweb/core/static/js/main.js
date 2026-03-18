@@ -8,6 +8,9 @@
    const bannerVideo = document.getElementById('banner-video');
    const videoSource = document.getElementById('video-source');
    const elegirnosImg = document.getElementById('elegirnos-img'); // Nuevo elemento imagen
+
+   
+   
    
    // --- Función Principal para aplicar el tema ---
    function applyTheme(theme) {
@@ -42,6 +45,14 @@
    
    // --- Inicialización al cargar la página ---
    document.addEventListener('DOMContentLoaded', () => {
+    const menuToggle = document.getElementById("menu-toggle");
+    const navMenu = document.getElementById("nav-menu");
+
+      menuToggle.addEventListener("click", () => {
+      menuToggle.classList.toggle("open");
+      navMenu.classList.toggle("active");
+    });
+
      const savedTheme = localStorage.getItem('theme');
      
      // LÓGICA DE DEFAULT:

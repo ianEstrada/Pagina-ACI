@@ -772,6 +772,37 @@ body.light-mode .service-banner-visual img {
 
 /* Media Query específica del componente .service-row */
 @media (max-width: 768px) {
+   .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar-left {
+    flex: 1;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .company-name {
+    font-size: 11px;
+    max-width: 140px;
+  }
+
+  .theme-switch-wrapper {
+    position: absolute;
+    right: 60px;
+    top: 20px;
+  }
+
+  .menu-toggle {
+    position: absolute;
+    right: 15px;
+    top: 20px;
+  }
+
   .service-row {
     flex-direction: column; 
     text-align: center;
