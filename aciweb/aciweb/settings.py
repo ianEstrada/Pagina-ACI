@@ -78,8 +78,12 @@ WSGI_APPLICATION = 'aciweb.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'aci_interno_db',
+        'USER': 'aci_user',
+        'PASSWORD': 'Aci_User12',
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
 
